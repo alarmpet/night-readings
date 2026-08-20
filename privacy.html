@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 · 밤에 읽는 말</title>
+<style>
+  body{max-width:44rem;margin:0 auto;padding:3rem 1.25rem;line-height:1.75;
+       font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#1f2328}
+  h1{font-size:1.6rem} h2{font-size:1.1rem;margin-top:2.2rem}
+  table{border-collapse:collapse;width:100%;margin-top:.6rem}
+  th,td{border:1px solid #d0d7de;padding:.5rem .6rem;text-align:left;font-size:.95rem}
+  .muted{color:#6b7280;font-size:.9rem}
+  @media (prefers-color-scheme:dark){
+    body{background:#0e1018;color:#e6e6e6}.muted{color:#9aa0aa}th,td{border-color:#30363d}}
+</style>
+</head>
+<body>
+<h1>개인정보처리방침</h1>
+<p class="muted">서비스명: 밤에 읽는 말 (Night Readings Publisher) · 최종 수정 2026-08-20</p>
+
+<h2>1. 요약</h2>
+<p>본 서비스는 운영자 본인의 계정에 영상을 게시하기 위한 개인용 자동화 도구입니다.
+<strong>제3자 이용자가 없으며, 타인의 개인정보를 수집하지 않습니다.</strong>
+수집하는 정보는 운영자 본인 계정의 연동에 필요한 최소한으로 한정됩니다.</p>
+
+<h2>2. 수집·보관하는 정보</h2>
+<table>
+  <tr><th>항목</th><th>목적</th><th>보관 위치</th></tr>
+  <tr><td>OAuth 액세스 토큰 · 리프레시 토큰</td><td>영상 업로드 권한 유지</td>
+      <td>운영자 개인 PC, AES-256-GCM 암호화 저장</td></tr>
+  <tr><td>계정 식별자(open_id), 표시 이름, 프로필 이미지 URL</td>
+      <td>어느 계정에 올리는지 확인 — 잘못된 계정 게시 방지</td>
+      <td>운영자 개인 PC</td></tr>
+  <tr><td>업로드 결과(영상 ID, 게시 시각, 상태)</td><td>중복 업로드 방지 및 발행 이력 관리</td>
+      <td>운영자 개인 PC의 로컬 SQLite 파일</td></tr>
+</table>
+
+<h2>3. 수집하지 않는 정보</h2>
+<p>시청자 정보, 팔로워 목록, 댓글, 다른 이용자의 계정 정보, 위치 정보, 연락처는 조회하지도
+저장하지도 않습니다.</p>
+
+<h2>4. 제3자 제공 및 외부 전송</h2>
+<p>수집한 정보를 제3자에게 제공하거나 판매하지 않습니다. 데이터는 운영자의 개인 PC를
+벗어나지 않으며, 유일한 외부 통신은 게시를 위한 TikTok 및 YouTube 공식 API 호출입니다.
+분석 도구나 광고 SDK를 사용하지 않습니다.</p>
+
+<h2>5. 보관 기간과 파기</h2>
+<p>토큰은 연동이 유지되는 동안 보관하며, 각 플랫폼에서 권한을 철회하거나 로컬 토큰 파일을
+삭제하면 즉시 파기됩니다. 발행 이력은 운영자가 삭제할 때까지 로컬에 남습니다.</p>
+
+<h2>6. 권한 철회 방법</h2>
+<p>TikTok 앱의 설정 → 보안 및 로그인 → 앱 관리, 또는 Google 계정의 보안 → 타사 앱 연결에서
+언제든지 철회할 수 있습니다.</p>
+
+<h2>7. 문의</h2>
+<p>petblo12@gmail.com</p>
+</body>
+</html>

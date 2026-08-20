@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>밤에 읽는 말 · Night Readings</title>
+<style>
+  body{max-width:44rem;margin:0 auto;padding:3rem 1.25rem;line-height:1.75;
+       font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#1f2328}
+  h1{font-size:1.8rem;margin-bottom:.2rem} h2{font-size:1.05rem;margin-top:2.2rem}
+  .muted{color:#6b7280;font-size:.95rem}
+  ol{padding-left:1.2rem} li{margin:.35rem 0}
+  footer{margin-top:3rem;padding-top:1.2rem;border-top:1px solid #d0d7de;font-size:.9rem}
+  a{color:#0969da}
+  @media (prefers-color-scheme:dark){
+    body{background:#0e1018;color:#e6e6e6}.muted{color:#9aa0aa}
+    footer{border-color:#30363d}a{color:#79c0ff}}
+</style>
+</head>
+<body>
+<h1>밤에 읽는 말</h1>
+<p class="muted">Night Readings — 개인용 짧은 영상 자동 발행 도구</p>
+
+<h2>무엇을 하나</h2>
+<p>고전 명언과 성경 구절을 소재로 60초 안팎의 세로형 영상을 만들어, 운영자 본인이 소유한
+두 개의 채널에 올립니다. 대본 생성, 음성 합성, 자막, 배경 음악, 영상 합성, 업로드까지
+한 번에 이어집니다.</p>
+
+<h2>어떻게 돌아가나</h2>
+<ol>
+  <li>매일 새벽 소재를 하나 고르고 대본을 만듭니다. 길이·문체·마무리 규칙을 기계가 검사하고,
+      통과하지 못하면 그 편은 만들지 않습니다.</li>
+  <li>음성과 자막을 붙이고 장면 이미지를 생성해 세로형 영상으로 합칩니다.</li>
+  <li>완성된 편을 로컬 데이터베이스에 기록합니다.</li>
+  <li>제작이 끝나면 기록된 순서대로 YouTube에는 예약 공개로, TikTok에는 Content Posting
+      API로 올립니다.</li>
+</ol>
+
+<h2>누가 쓰나</h2>
+<p>운영자 개인만 사용합니다. 회원 가입이 없고, 제3자 이용자를 받지 않으며, 타인의 계정에
+접근하지 않습니다.</p>
+
+<h2>연동</h2>
+<p>TikTok과 YouTube의 공식 OAuth로 운영자 본인의 계정 권한만 위임받습니다. 위임 범위는
+영상 업로드와 계정 기본 정보 조회로 한정되며, 각 플랫폼 설정에서 언제든 철회할 수 있습니다.</p>
+
+<footer>
+  <a href="./terms.html">이용약관</a> ·
+  <a href="./privacy.html">개인정보처리방침</a> ·
+  petblo12@gmail.com
+</footer>
+</body>
+</html>
